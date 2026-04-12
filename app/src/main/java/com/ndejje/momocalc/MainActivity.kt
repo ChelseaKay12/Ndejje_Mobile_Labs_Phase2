@@ -81,8 +81,24 @@ fun HoistedAmountInput (
         )
     }
 }
-@Preview(showBackground = true)
+@Preview(showBackground = true, name = "Empty State")
 @Composable
-fun InternalStateInputPreview() {
-    InternalStateInput ()
+fun PreviewEmpty() {
+    HoistedAmountInput(amount = "",
+        onAmountChange = {})
+}
+@Preview(showBackground = true, name = "Filled State")
+@Composable
+fun PreviewFilled() {
+    HoistedAmountInput(
+        amount = "50000",
+        onAmountChange = {})
+}
+@Preview(showBackground = true, name = "Error State")
+@Composable
+fun PreviewError() {
+    HoistedAmountInput(
+        amount = "chelsea",
+        onAmountChange = {}, isError = true
+    )
 }
