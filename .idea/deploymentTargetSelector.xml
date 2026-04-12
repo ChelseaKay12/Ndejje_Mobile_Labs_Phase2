@@ -4,7 +4,7 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-03-30T12:44:15.346038Z">
+        <DropdownSelection timestamp="2026-04-12T18:50:49.060485400Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Chelsea\.android\avd\Medium_Phone.avd" />
